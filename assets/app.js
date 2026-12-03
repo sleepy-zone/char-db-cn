@@ -793,10 +793,10 @@ trackEvent("build_view", { lib: "build" });
 document.addEventListener(
   "click",
   function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href*="drive.uc.cn"], a[href*="pan.xunlei.com"]') : null;
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="pan.quark.cn"], a[href*="pan.xunlei.com"]') : null;
     if (!a) return;
     var href = a.getAttribute("href") || "";
-    var dest = a.dataset.pan || (href.indexOf("drive.uc.cn") >= 0 ? "pan_uc" : "pan_xunlei");
+    var dest = a.dataset.pan || (href.indexOf("pan.quark.cn") >= 0 ? "pan_quark" : "pan_xunlei");
     trackEvent(dest, { href: href.slice(0, 60) });
   },
   true

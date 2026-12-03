@@ -37,16 +37,16 @@ window.LOCAL_ORIGINALS = {
 
 ## 原图下载
 
-顶部导航右侧常驻两组下载入口，每组都给 UC 网盘和迅雷网盘两条，内容相同。
+顶部导航右侧常驻两组下载入口，每组都给 夸克网盘和迅雷网盘两条，内容相同。
 
 **原图包**（1,027 张原图 JPEG 1024×1536 + 281 张姿势线稿 PNG，共 191 MB）
 
-- UC 网盘：<https://drive.uc.cn/s/3d9f9a726af44>
+- 夸克网盘：<https://pan.quark.cn/s/b18c3791645b>
 - 迅雷网盘：<https://pan.xunlei.com/s/VP6taL3v0z9hKwOzDXhJxh6TA1?pwd=ycnb>（提取码 ycnb）
 
 **单品图包**（1,320 张无人物单品图 PNG 512×768，共 465 MB）
 
-- UC 网盘：<https://drive.uc.cn/s/bfb9b8494c934>
+- 夸克网盘：<https://pan.quark.cn/s/adb9f57434be>
 - 迅雷网盘：<https://pan.xunlei.com/s/VP6taYv-Y8LL17B9cqBZBY9OA1?pwd=27dz>（提取码 27dz）
 
 鼠标悬停包名可看包含内容说明。
