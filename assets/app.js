@@ -788,15 +788,15 @@ trackEvent("build_view", { lib: "build" });
 })();
 
 /* ---------- 网盘点击专用埋点 ----------
-   Clarity 自带的「出站点击」是聚合事件，分不出 UC / 迅雷，也没法只统计网盘。
+   Clarity 自带的「出站点击」是聚合事件，分不出盘宝 / 夸克 / 迅雷，也没法只统计网盘。
    用事件委托（一个监听器、capture 阶段），不挂在具体链接上，避免之前那种点击链路问题。 */
 document.addEventListener(
   "click",
   function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href*="pan.quark.cn"], a[href*="pan.xunlei.com"]') : null;
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="panbao.party"], a[href*="pan.quark.cn"], a[href*="pan.xunlei.com"]') : null;
     if (!a) return;
     var href = a.getAttribute("href") || "";
-    var dest = a.dataset.pan || (href.indexOf("pan.quark.cn") >= 0 ? "pan_quark" : "pan_xunlei");
+    var dest = a.dataset.pan || (href.indexOf("panbao.party") >= 0 ? "pan_panbao" : href.indexOf("pan.quark.cn") >= 0 ? "pan_quark" : "pan_xunlei");
     trackEvent(dest, { href: href.slice(0, 60) });
   },
   true

@@ -37,17 +37,15 @@ window.LOCAL_ORIGINALS = {
 
 ## 原图下载
 
-顶部导航右侧常驻两组下载入口，每组都给 夸克网盘和迅雷网盘两条，内容相同。
+顶部导航右侧常驻两组下载入口，每组进入盘宝对应页面后可选择夸克 / 迅雷线路，内容相同。
 
 **原图包**（1,027 张原图 JPEG 1024×1536 + 281 张姿势线稿 PNG，共 191 MB）
 
-- 夸克网盘：<https://pan.quark.cn/s/b18c3791645b>
-- 迅雷网盘：<https://pan.xunlei.com/s/VP6taL3v0z9hKwOzDXhJxh6TA1?pwd=ycnb>（提取码 ycnb）
+- 盘宝 PanBao：<https://panbao.party/r/char-db-originals>
 
 **单品图包**（1,320 张无人物单品图 PNG 512×768，共 465 MB）
 
-- 夸克网盘：<https://pan.quark.cn/s/adb9f57434be>
-- 迅雷网盘：<https://pan.xunlei.com/s/VP6taYv-Y8LL17B9cqBZBY9OA1?pwd=27dz>（提取码 27dz）
+- 盘宝 PanBao：<https://panbao.party/r/char-db-garments>
 
 鼠标悬停包名可看包含内容说明。
 
